@@ -1,12 +1,12 @@
 {
-  "name": "Pizza Order List",
+  "name": "Pizza Order List V2",
   "short_name": "Pizza Order",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f5f7f6",
   "theme_color": "#176b47",
-  "description": "Daily inventory ordering and copyable supplier lists.",
+  "description": "Editable daily inventory orders and master product management.",
   "icons": [
     {
       "src": "./icon-192.png",

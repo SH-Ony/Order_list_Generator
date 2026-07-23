@@ -1,20 +1,16 @@
-PIZZA ORDER LIST — VERSION 1
+PIZZA ORDER LIST — VERSION 2
 
-FASTEST TEST
-1. Extract the ZIP.
-2. Open inventory_order_app_standalone.html in Chrome.
-3. Select products and press Copy list.
+NEW FEATURES
+- Order Done saves the order and clears all marked products.
+- Saved orders can be copied, edited, duplicated, and deleted.
+- Editing can overwrite the saved order or save as a new order.
+- The full master product list is editable.
+- Product name, category, unit, step, and active status can be changed.
+- Products can be deleted from the master list.
+- Existing Version 1 orders and custom products are migrated automatically when possible.
 
-ANDROID INSTALL
-Host the PWA folder on an HTTPS static host such as GitHub Pages or Netlify. Open it in Chrome, then choose Add to Home screen / Install app. It works offline after the first load.
+UPDATE GITHUB PAGES
+Replace index.html, app.js, styles.css, service-worker.js, and manifest.webmanifest in the repository. Keep the existing icons. Commit the changes and wait for GitHub Pages to deploy.
 
-LOCAL TEST
-Run: python -m http.server 8000
-Open: http://localhost:8000
-
-NOTES
-- Saved orders and custom products stay in browser localStorage.
-- Clearing browser/site data removes saved orders.
-- Version 1 has no cloud sync.
-- Default location is Lyngby.
-- Units use “canteen”, not “carton”.
+ANDROID CACHE
+After deployment, close the installed app completely and reopen it. If the old version remains, open the site in Chrome, refresh once, then reopen the installed app.
