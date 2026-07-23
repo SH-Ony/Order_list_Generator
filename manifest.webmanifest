@@ -6,7 +6,7 @@
   "display": "standalone",
   "background_color": "#f5f7f6",
   "theme_color": "#176b47",
-  "description": "Editable daily inventory orders and master product management.",
+  "description": "Daily inventory ordering with editable products, saved order templates, and update notifications.",
   "icons": [
     {
       "src": "./icon-192.png",

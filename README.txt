@@ -1,16 +1,38 @@
-PIZZA ORDER LIST — VERSION 2
+PIZZA ORDER LIST — VERSION 1.2
 
-NEW FEATURES
-- Order Done saves the order and clears all marked products.
-- Saved orders can be copied, edited, duplicated, and deleted.
-- Editing can overwrite the saved order or save as a new order.
-- The full master product list is editable.
-- Product name, category, unit, step, and active status can be changed.
-- Products can be deleted from the master list.
-- Existing Version 1 orders and custom products are migrated automatically when possible.
+WHAT CHANGED
+------------
+- Manage Products is collapsed by default to keep the daily screen clean.
+- Saved orders now have only Copy, Edit, and Delete actions.
+- Edit loads a saved order as a template; the original stays unchanged.
+- Removed Update Saved Order, Save as New, and Duplicate controls.
+- Order Done is now the single final action: it saves once, clears selections,
+  resets the date, and prepares the next order.
+- Added an in-app update detector with Update Now and Later controls.
+- The footer version is controlled by one APP_VERSION constant in app.js.
 
-UPDATE GITHUB PAGES
-Replace index.html, app.js, styles.css, service-worker.js, and manifest.webmanifest in the repository. Keep the existing icons. Commit the changes and wait for GitHub Pages to deploy.
+DATA SAFETY
+-----------
+This release intentionally keeps the existing localStorage keys used by v1.1.
+Saved orders, edited products, custom products, favorites, and the current draft
+remain on the same device and browser after updating.
 
-ANDROID CACHE
-After deployment, close the installed app completely and reopen it. If the old version remains, open the site in Chrome, refresh once, then reopen the installed app.
+UPLOAD TO GITHUB
+----------------
+1. Extract pizza_order_app_v1_2.zip.
+2. Open the extracted folder.
+3. Upload all files inside it to the root of the GitHub repository.
+4. Commit with: Release v1.2
+5. Wait for GitHub Pages to deploy.
+
+FIRST UPDATE FROM v1.1
+----------------------
+The old v1.1 service worker may still serve cached files on a phone. After the
+GitHub deployment, open the website in Chrome, refresh once, fully close the
+installed app, and reopen it. From v1.2 onward, future releases can show the
+new in-app update notification.
+
+VERSIONING
+----------
+v1.x remains the offline/local-storage application.
+v2.0 is reserved for the future database-backed, multi-user synchronized app.
